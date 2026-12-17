@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-paper: #f6f2e9;
+    --bg-white: #fffefa;
+    --bg-stone: #e7e0d3;
+    --border-editorial: #d8d0c3;
+    --text-ink: #20242c;
+    --text-muted: #716f69;
+    --accent-burgundy: #873d48;
+    --accent-burgundy-hover: #6f303a;
+    --accent-gold: #c5a46d;
+    --accent-burgundy-soft: rgba(135, 61, 72, 0.1);
+  }
+
+  body {
+    background-color: var(--bg-paper);
+    color: var(--text-ink);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: 'Lora', Georgia, Cambria, serif;
+    letter-spacing: -0.015em;
+  }
+}
+
+/* Accessible high-contrast focus ring on warm paper */
+:focus-visible {
+  outline: 2px solid #873d48;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
